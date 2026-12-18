@@ -9,21 +9,51 @@
       （12 小时缓存，离线/限流时回落到 fallback 数据，fallback 由脚本每日更新）。
    ============================================================ */
 window.FRONTIER = {
-  updated: "2026-12-17",
+  updated: "2026-12-18",
 
   // ---- 近期动态（最新在前）----
   picks: [
     {
-      date: "2026-12-17",
+      date: "2026-12-18",
       repo: "morluto/rea",
       label: "自动核验",
-      text: "现象级 agent 项目：一个 MCP + 一套 skill，让 agent 逆向从 App 行为到原生二进制的一切。GitHub API 每日核验：最近推送 2026-12-17，当前星标 502.2k。",
+      text: "现象级 agent 项目：一个 MCP + 一套 skill，让 agent 逆向从 App 行为到原生二进制的一切。GitHub API 每日核验：最近推送 2026-12-18，当前星标 503.3k。",
     },
     {
-      date: "2026-12-17",
+      date: "2026-12-18",
+      repo: "modelcontextprotocol/servers",
+      label: "自动核验",
+      text: "Model Context Protocol 官方服务器合集：给大模型接文件、数据库、网页等工具的标准方式。GitHub API 每日核验：最近推送 2026-12-18，当前星标 93k。",
+    },
+    {
+      date: "2026-12-18",
       repo: "openai/openai-agents-python",
       label: "自动核验",
-      text: "OpenAI 官方多智能体框架：用几行代码编排带工具、交接与守卫的智能体工作流。GitHub API 每日核验：最近推送 2026-12-17，当前星标 31.3k。",
+      text: "OpenAI 官方多智能体框架：用几行代码编排带工具、交接与守卫的智能体工作流。GitHub API 每日核验：最近推送 2026-12-18，当前星标 31.3k。",
+    },
+    {
+      date: "2026-12-18",
+      repo: "openai/openai-cookbook",
+      label: "自动核验",
+      text: "OpenAI 官方的 API 使用示例与实操指南合集。GitHub API 每日核验：最近推送 2026-12-18，当前星标 78.4k。",
+    },
+    {
+      date: "2026-12-18",
+      repo: "stanfordnlp/dspy",
+      label: "自动核验",
+      text: "斯坦福出品：把提示词工程变成「编程 + 自动优化」，用指标驱动地改进 LLM 流水线。GitHub API 每日核验：最近推送 2026-12-18，当前星标 39.6k。",
+    },
+    {
+      date: "2026-12-18",
+      repo: "huggingface/transformers",
+      label: "自动核验",
+      text: "Hugging Face 旗舰库：数千个预训练模型的一站式下载与使用入口。GitHub API 每日核验：最近推送 2026-12-18，当前星标 170k。",
+    },
+    {
+      date: "2026-12-18",
+      repo: "stanfordnlp/stanza",
+      label: "自动核验",
+      text: "斯坦福官方多语言 NLP 工具包，支持 70+ 种语言。GitHub API 每日核验：最近推送 2026-12-18，当前星标 8k。",
     },
     {
       date: "2026-12-17",
@@ -33,27 +63,9 @@ window.FRONTIER = {
     },
     {
       date: "2026-12-17",
-      repo: "openai/openai-cookbook",
-      label: "自动核验",
-      text: "OpenAI 官方的 API 使用示例与实操指南合集。GitHub API 每日核验：最近推送 2026-12-17，当前星标 78.4k。",
-    },
-    {
-      date: "2026-12-17",
       repo: "rasbt/LLMs-from-scratch",
       label: "自动核验",
       text: "用 PyTorch 一步步从零实现一个类 ChatGPT 模型。GitHub API 每日核验：最近推送 2026-12-17，当前星标 110.1k。",
-    },
-    {
-      date: "2026-12-17",
-      repo: "stanfordnlp/dspy",
-      label: "自动核验",
-      text: "斯坦福出品：把提示词工程变成「编程 + 自动优化」，用指标驱动地改进 LLM 流水线。GitHub API 每日核验：最近推送 2026-12-17，当前星标 39.6k。",
-    },
-    {
-      date: "2026-12-17",
-      repo: "huggingface/transformers",
-      label: "自动核验",
-      text: "Hugging Face 旗舰库：数千个预训练模型的一站式下载与使用入口。GitHub API 每日核验：最近推送 2026-12-17，当前星标 169.9k。",
     },
     {
       date: "2026-12-17",
@@ -63,27 +75,15 @@ window.FRONTIER = {
     },
     {
       date: "2026-12-17",
-      repo: "stanfordnlp/stanza",
+      repo: "pytorch/tutorials",
       label: "自动核验",
-      text: "斯坦福官方多语言 NLP 工具包，支持 70+ 种语言。GitHub API 每日核验：最近推送 2026-12-17，当前星标 7.9k。",
+      text: "PyTorch 官方教程集：从张量入门到分布式训练、部署的全链路。GitHub API 每日核验：最近推送 2026-12-17，当前星标 9.5k。",
     },
     {
       date: "2026-12-17",
       repo: "hiyouga/LlamaFactory",
       label: "自动核验",
       text: "一站式大模型微调工具：100+ 模型的 LoRA/全参微调与评估（ACL 2024）。GitHub API 每日核验：最近推送 2026-12-17，当前星标 76.6k。",
-    },
-    {
-      date: "2026-12-17",
-      repo: "computationalstylistics/stylo",
-      label: "自动核验",
-      text: "计量文体学的标准 R 包，内置 Burrows Delta 等经典算法。GitHub API 每日核验：最近推送 2026-12-17，当前星标 232。",
-    },
-    {
-      date: "2026-12-17",
-      repo: "dariusk/corpora",
-      label: "自动核验",
-      text: "数百个 JSON 格式的趣味小型语料（食物、地名、词汇分类……）。GitHub API 每日核验：最近推送 2026-12-17，当前星标 5.1k。",
     },
   ],
 
@@ -131,16 +131,16 @@ window.FRONTIER = {
   // ---- 实时活跃度看板（自动刷新，无需手工维护）----
   live: {
     repos: [
-      { repo: "morluto/rea", name: "REA", fallback: { stars: 502220, pushed: "2026-12-17" } },
-      { repo: "huggingface/transformers", name: "Transformers", fallback: { stars: 169933, pushed: "2026-12-17" } },
-      { repo: "microsoft/generative-ai-for-beginners", name: "GenAI for Beginners", fallback: { stars: 125554, pushed: "2026-12-17" } },
-      { repo: "rasbt/LLMs-from-scratch", name: "LLMs from Scratch", fallback: { stars: 110089, pushed: "2026-12-17" } },
-      { repo: "mlabonne/llm-course", name: "LLM Course", fallback: { stars: 85770, pushed: "2026-02-05" } },
-      { repo: "d2l-ai/d2l-zh", name: "动手学深度学习", fallback: { stars: 83013, pushed: "2024-07-30" } },
-      { repo: "chinese-poetry/chinese-poetry", name: "chinese-poetry", fallback: { stars: 54776, pushed: "2026-06-17" } },
-      { repo: "hankcs/HanLP", name: "HanLP", fallback: { stars: 36554, pushed: "2026-12-12" } },
-      { repo: "EleutherAI/lm-evaluation-harness", name: "LM Eval Harness", fallback: { stars: 14690, pushed: "2026-12-16" } },
-      { repo: "explosion/spaCy", name: "spaCy", fallback: { stars: 34152, pushed: "2026-12-09" } },
+      { repo: "morluto/rea", name: "REA", fallback: { stars: 503296, pushed: "2026-12-18" } },
+      { repo: "huggingface/transformers", name: "Transformers", fallback: { stars: 169995, pushed: "2026-12-18" } },
+      { repo: "microsoft/generative-ai-for-beginners", name: "GenAI for Beginners", fallback: { stars: 125603, pushed: "2026-12-17" } },
+      { repo: "rasbt/LLMs-from-scratch", name: "LLMs from Scratch", fallback: { stars: 110146, pushed: "2026-12-17" } },
+      { repo: "mlabonne/llm-course", name: "LLM Course", fallback: { stars: 85802, pushed: "2026-02-05" } },
+      { repo: "d2l-ai/d2l-zh", name: "动手学深度学习", fallback: { stars: 83027, pushed: "2024-07-30" } },
+      { repo: "chinese-poetry/chinese-poetry", name: "chinese-poetry", fallback: { stars: 54837, pushed: "2026-06-17" } },
+      { repo: "hankcs/HanLP", name: "HanLP", fallback: { stars: 36558, pushed: "2026-12-12" } },
+      { repo: "EleutherAI/lm-evaluation-harness", name: "LM Eval Harness", fallback: { stars: 14695, pushed: "2026-12-16" } },
+      { repo: "explosion/spaCy", name: "spaCy", fallback: { stars: 34155, pushed: "2026-12-09" } },
     ],
   },
 
