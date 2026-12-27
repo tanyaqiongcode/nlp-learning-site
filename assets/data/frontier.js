@@ -9,15 +9,27 @@
       （12 小时缓存，离线/限流时回落到 fallback 数据，fallback 由脚本每日更新）。
    ============================================================ */
 window.FRONTIER = {
-  updated: "2026-12-26",
+  updated: "2026-12-27",
 
   // ---- 近期动态（最新在前）----
   picks: [
     {
-      date: "2026-12-26",
+      date: "2026-12-27",
+      repo: "openai/openai-agents-python",
+      label: "自动核验",
+      text: "OpenAI 官方多智能体框架：用几行代码编排带工具、交接与守卫的智能体工作流。GitHub API 每日核验：最近推送 2026-12-27，当前星标 31.6k。",
+    },
+    {
+      date: "2026-12-27",
       repo: "morluto/rea",
       label: "自动核验",
-      text: "现象级 agent 项目：一个 MCP + 一套 skill，让 agent 逆向从 App 行为到原生二进制的一切。GitHub API 每日核验：最近推送 2026-12-26，当前星标 511.1k。",
+      text: "现象级 agent 项目：一个 MCP + 一套 skill，让 agent 逆向从 App 行为到原生二进制的一切。GitHub API 每日核验：最近推送 2026-12-27，当前星标 512k。",
+    },
+    {
+      date: "2026-12-27",
+      repo: "openai/openai-cookbook",
+      label: "自动核验",
+      text: "OpenAI 官方的 API 使用示例与实操指南合集。GitHub API 每日核验：最近推送 2026-12-27，当前星标 78.8k。",
     },
     {
       date: "2026-12-26",
@@ -27,15 +39,15 @@ window.FRONTIER = {
     },
     {
       date: "2026-12-26",
-      repo: "openai/openai-agents-python",
+      repo: "stanfordnlp/dspy",
       label: "自动核验",
-      text: "OpenAI 官方多智能体框架：用几行代码编排带工具、交接与守卫的智能体工作流。GitHub API 每日核验：最近推送 2026-12-26，当前星标 31.6k。",
+      text: "斯坦福出品：把提示词工程变成「编程 + 自动优化」，用指标驱动地改进 LLM 流水线。GitHub API 每日核验：最近推送 2026-12-26，当前星标 39.7k。",
     },
     {
       date: "2026-12-26",
-      repo: "openai/openai-cookbook",
+      repo: "huggingface/transformers",
       label: "自动核验",
-      text: "OpenAI 官方的 API 使用示例与实操指南合集。GitHub API 每日核验：最近推送 2026-12-26，当前星标 78.7k。",
+      text: "Hugging Face 旗舰库：数千个预训练模型的一站式下载与使用入口。GitHub API 每日核验：最近推送 2026-12-26，当前星标 170.4k。",
     },
     {
       date: "2026-12-26",
@@ -47,19 +59,13 @@ window.FRONTIER = {
       date: "2026-12-26",
       repo: "vinta/awesome-python",
       label: "自动核验",
-      text: "「我想用 Python 做 X，该用哪个库」的权威答案库。GitHub API 每日核验：最近推送 2026-12-26，当前星标 342.5k。",
+      text: "「我想用 Python 做 X，该用哪个库」的权威答案库。GitHub API 每日核验：最近推送 2026-12-26，当前星标 342.7k。",
     },
     {
-      date: "2026-12-25",
-      repo: "stanfordnlp/dspy",
+      date: "2026-12-26",
+      repo: "awesomedata/awesome-public-datasets",
       label: "自动核验",
-      text: "斯坦福出品：把提示词工程变成「编程 + 自动优化」，用指标驱动地改进 LLM 流水线。GitHub API 每日核验：最近推送 2026-12-25，当前星标 39.7k。",
-    },
-    {
-      date: "2026-12-25",
-      repo: "huggingface/transformers",
-      label: "自动核验",
-      text: "Hugging Face 旗舰库：数千个预训练模型的一站式下载与使用入口。GitHub API 每日核验：最近推送 2026-12-25，当前星标 170.3k。",
+      text: "按 25+ 学科整理的高质量公开数据集总表。GitHub API 每日核验：最近推送 2026-12-26，当前星标 81.2k。",
     },
     {
       date: "2026-12-25",
@@ -74,16 +80,10 @@ window.FRONTIER = {
       text: "一站式大模型微调工具：100+ 模型的 LoRA/全参微调与评估（ACL 2024）。GitHub API 每日核验：最近推送 2026-12-25，当前星标 76.7k。",
     },
     {
-      date: "2026-12-25",
-      repo: "awesomedata/awesome-public-datasets",
-      label: "自动核验",
-      text: "按 25+ 学科整理的高质量公开数据集总表。GitHub API 每日核验：最近推送 2026-12-25，当前星标 81.2k。",
-    },
-    {
       date: "2026-12-24",
       repo: "microsoft/generative-ai-for-beginners",
       label: "自动核验",
-      text: "微软官方 21 课生成式 AI 入门，从原理讲到应用与伦理。GitHub API 每日核验：最近推送 2026-12-24，当前星标 126k。",
+      text: "微软官方 21 课生成式 AI 入门，从原理讲到应用与伦理。GitHub API 每日核验：最近推送 2026-12-24，当前星标 126.1k。",
     },
   ],
 
@@ -131,16 +131,16 @@ window.FRONTIER = {
   // ---- 实时活跃度看板（自动刷新，无需手工维护）----
   live: {
     repos: [
-      { repo: "morluto/rea", name: "REA", fallback: { stars: 511102, pushed: "2026-12-26" } },
-      { repo: "huggingface/transformers", name: "Transformers", fallback: { stars: 170313, pushed: "2026-12-25" } },
-      { repo: "microsoft/generative-ai-for-beginners", name: "GenAI for Beginners", fallback: { stars: 126012, pushed: "2026-12-24" } },
-      { repo: "rasbt/LLMs-from-scratch", name: "LLMs from Scratch", fallback: { stars: 110532, pushed: "2026-12-17" } },
-      { repo: "mlabonne/llm-course", name: "LLM Course", fallback: { stars: 85972, pushed: "2026-02-05" } },
-      { repo: "d2l-ai/d2l-zh", name: "动手学深度学习", fallback: { stars: 83123, pushed: "2024-07-30" } },
-      { repo: "chinese-poetry/chinese-poetry", name: "chinese-poetry", fallback: { stars: 54967, pushed: "2026-06-17" } },
+      { repo: "morluto/rea", name: "REA", fallback: { stars: 512042, pushed: "2026-12-27" } },
+      { repo: "huggingface/transformers", name: "Transformers", fallback: { stars: 170382, pushed: "2026-12-26" } },
+      { repo: "microsoft/generative-ai-for-beginners", name: "GenAI for Beginners", fallback: { stars: 126059, pushed: "2026-12-24" } },
+      { repo: "rasbt/LLMs-from-scratch", name: "LLMs from Scratch", fallback: { stars: 110568, pushed: "2026-12-17" } },
+      { repo: "mlabonne/llm-course", name: "LLM Course", fallback: { stars: 85986, pushed: "2026-02-05" } },
+      { repo: "d2l-ai/d2l-zh", name: "动手学深度学习", fallback: { stars: 83120, pushed: "2024-07-30" } },
+      { repo: "chinese-poetry/chinese-poetry", name: "chinese-poetry", fallback: { stars: 54980, pushed: "2026-06-17" } },
       { repo: "hankcs/HanLP", name: "HanLP", fallback: { stars: 36563, pushed: "2026-12-23" } },
-      { repo: "EleutherAI/lm-evaluation-harness", name: "LM Eval Harness", fallback: { stars: 14753, pushed: "2026-12-21" } },
-      { repo: "explosion/spaCy", name: "spaCy", fallback: { stars: 34168, pushed: "2026-12-25" } },
+      { repo: "EleutherAI/lm-evaluation-harness", name: "LM Eval Harness", fallback: { stars: 14758, pushed: "2026-12-21" } },
+      { repo: "explosion/spaCy", name: "spaCy", fallback: { stars: 34169, pushed: "2026-12-25" } },
     ],
   },
 
